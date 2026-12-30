@@ -1,69 +1,52 @@
-<h1 align="center">Assalamu Alaykum 👋, I'm Muhammad Shiraz Kamran</h1>
+<h1 align="center">Assalamu Alaikum 👋, I'm Shiraz</h1>
 
 <p align="center">
-  <a href="https://mshiraz.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-mshiraz.com-blueviolet?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <br>
-  <img src="./up-arrow.svg" width="60" height="60">
-  <br>
-  <a href="https://linkedin.com/in/mshirazkamran"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-mshirazkamran-blue?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  Final-year Software Engineering student @ COMSATS University Islamabad · Pakistan
 </p>
 
 <p align="center">
-   <b>Software Engineering Student</b> @ COMSATS University, Islamabad<br>
-   7th Semester &nbsp;•&nbsp; 3 years into a 4-year degree
+  <a href="https://mshiraz.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-mshiraz.com-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://linkedin.com/in/mshirazkamran"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-mshirazkamran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
 
 ---
 
-###  About Me
- - Interned at **PSO** (Pakistan State Oil)
- - I'm passionate about **software development** and always exploring new technologies. I believe **small, consistent steps lead to big changes**.
+### 🚀 About Me
 
-- 🔭 Currently building projects across web dev, backend systems, and automation
-- 🌱 Learning something new every semester — from data structures to cloud tools
-- ⚡ Fun fact: I'll happily talk tech, cook a meal, or play a badminton match — in no particular order
+I'm a **backend-focused developer** from Islamabad, Pakistan. I mostly work with **TypeScript/Node.js** and **Python**, building APIs and adding **AI features** that do real work.
+
+- 🤖 **AI:** LLM apps with **Groq** and **Gemini** and other providers, speech-to-text with **Whisper**, and **RAG**.
+- 🛠️ **Backend:** REST APIs, webhooks, background jobs and auth with **Fastify**, **FastAPI** and **PostgreSQL**, MongoDB.
+- ☁️ **DevOps:** **Docker**, **GitHub Actions** CI/CD and Linux servers on **AWS** and **Azure**.
+- 🔭 **Currently:** building **AutoMeet**, my final year project, and learning more about system design.
+
+### 🧩 Things I've built
+
+- **[Yaadly](https://github.com/mshirazkamran/yaadley-flutter)**: a WhatsApp assistant that turns my voice notes (Urdu or English) into calendar events and to-dos. I use it every day.
+- **AutoMeet**: my final year project, a self-hosted tool that turns meetings into notes and Jira tasks. Still in progress.
+- **[Hadith Search](https://github.com/mshirazkamran/hadith-search)**: search hadith by meaning, not just keywords. [Try it](https://thehadith.netlify.app)
+- **VerbaTask**: voice bookkeeping for small shops, built with my team. We made the top 300 of 16,000+ teams at the Bano Qabil x Alibaba Cloud AI Hackathon.
+- **[Filebin CLI](https://pypi.org/project/filebin-cli/)**: share files from the terminal, published on PyPI.
+
+Interned at **10Pearls** (Java full-stack) and **Pakistan State Oil** (backend for a fuel loss detection system).
+
+### 🧰 Tools I use
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,python,java,nodejs,express,fastapi,spring,postgres,mongodb,redis,docker,githubactions,linux,aws,azure,react,nextjs,flutter" />
+</p>
+
+Plus Groq, Gemini, Whisper and Qdrant for the AI side.
 
 ---
 
-###  Languages & Tools
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,react,python,git,github,docker,vscode,idea,figma,html,css,nodejs" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mshirazkamran&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mshirazkamran&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
-<p align="center">
-  <img alt="Canva" src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white">
-  <img alt="Netlify" src="https://img.shields.io/badge/Netlify-%2300C7B7.svg?style=flat&logo=netlify&logoColor=white">
-  <img alt="Render" src="https://img.shields.io/badge/Render-%23000000.svg?style=flat&logo=render&logoColor=white">
-</p>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mshirazkamran&show_icons=true&theme=radical&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mshirazkamran&layout=compact&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mshirazkamran&theme=radical&hide_border=true" />
-</p>
-
----
-
-### 🐍 Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/mshirazkamran/mshirazkamran/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
 </p>
 
----
-
-### 🎯 Interests
-
-🏸 Badminton &nbsp;•&nbsp; 📰 Tech talk &nbsp;•&nbsp; 🧑‍🍳 Cooking
-
----
-
-<p align="center"><i>Thanks for stopping by — let's connect and build something!</i></p>
+<p align="center"><i>Outside code: badminton 🏸 and cooking 🧑‍🍳. Always happy to talk tech.</i></p>
